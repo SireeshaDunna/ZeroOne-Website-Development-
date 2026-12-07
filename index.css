@@ -1,0 +1,43 @@
+:root {--blue:#414fea;--ink:#111216}
+* {box-sizing:border-box}
+body {margin:0;color:var(--ink);font:17px/1.55 "Gill Sans",Calibri,Arial,sans-serif}
+header,footer {display:flex;align-items:center;justify-content:space-between;padding:12px 6vw;gap:16px}
+.logo {display:block;width:112px;height:49px;overflow:hidden}
+.logo img {display:block;width:112px;margin-top:-31px}
+nav {display:flex;align-items:center;gap:clamp(10px,2vw,32px);flex-wrap:wrap}
+a {color:var(--blue);font-weight:650;text-underline-offset:4px}
+nav a {text-decoration:none}
+nav a:hover {text-decoration:underline}
+.btn,button {display:inline-block;background:var(--blue);color:white;border:0;border-radius:5px;padding:10px 18px;font:inherit;font-weight:650;cursor:pointer;text-decoration:none}
+.btn:hover,button:hover {background:#303bc5}
+:focus-visible {outline:3px solid #8394ff;outline-offset:3px}
+section {padding:clamp(36px,6vw,84px) 6vw}
+.hero,.split {display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+.hero,footer {background:var(--ink);color:white}
+h1,h2,p,figure {margin:0}
+h1,h2 {line-height:1.05;letter-spacing:-.045em}
+h1 {font-size:clamp(40px,4.6vw,80px)}
+h2 {font-size:clamp(32px,3vw,52px)}
+em {color:var(--blue);font-style:normal}
+.hero em {color:#939aff}
+p {margin:16px 0 24px;max-width:70ch}
+figure {background:var(--blue);border-radius:8px;overflow:hidden}
+figure img {display:block;width:100%;aspect-ratio:1.4;object-fit:cover}
+figcaption,aside {padding:15px 22px}
+figcaption span,footer span {opacity:.82}
+figcaption {display:flex;justify-content:space-between}
+aside {justify-self:center;border-left:3px solid var(--blue)}
+strong {display:block;font-size:64px;line-height:1.1;color:var(--blue)}
+#courses,.panel {background:#f1f3ff}
+details {padding:15px 0;border-bottom:1px solid #babed6}
+summary {cursor:pointer;font-weight:650}
+.narrow,.panel {max-width:850px;margin:auto}
+.narrow h2 {margin-top:42px}
+.panel {max-width:520px;border-radius:12px;margin:5vw auto;padding:clamp(24px,4vw,56px)}
+form,label {display:grid;gap:7px}
+form {gap:16px}
+input,select {font:inherit;padding:10px;width:100%;border:1px solid #81859a;border-radius:4px;background:white}
+.check {display:flex;align-items:center}
+.check input {width:auto}
+footer a {color:white}
+@media(max-width:760px){header {align-items:flex-start;flex-direction:column}nav {font-size:15px}.hero,.split {grid-template-columns:1fr}aside {justify-self:start}.panel {margin:24px 4vw}}
